@@ -5,7 +5,8 @@
 **Software engineer in Austin · Pomona '26, CS + Math**
 I build things real people rely on, and I'm working toward assistive robots for people with limited mobility.
 
-[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://franciscomoralespuente.com)
+<a href="https://franciscomoralespuente.com"><img src="assets/website-banner.svg" alt="franciscomoralespuente.com" width="640"/></a>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-morales-puente-a93479259/)
 
 </div>
@@ -16,9 +17,10 @@ I build things real people rely on, and I'm working toward assistive robots for 
 
 | | Project | What it is |
 |:-:|---|---|
-| 🚐 | **[P-ickup](https://github.com/aspc/pickup)** | Airport rideshare matching used by **900+ students**. Bought by Pomona's student government. |
+| 🚐 | **[P-ickup](https://github.com/aspc/pickup)** | Airport rideshare matching for **900+ of Pomona's 1,500+ students**. Matched **1,600+ ride requests (~88%)**, cut each matching run from **4 to 2 min**, and was bought by student government for **$10K**. |
 | 👁️ | **[Eyes in Motion](https://github.com/Framor81/2024-SURP--Eyes-In-Motion-)** | Drive a robot with your eyes. 🥉 **3rd place**, ACM Student Research Competition at Tapia 2025. |
 | 🛤️ | **[BoxSim](https://github.com/Framor81/BoxSim)** | Draw paths in Unreal Engine 5 for a simulated robot to follow. *In progress.* |
+| 🃏 | **[OpenArena](https://openarena-jack.duckdns.org/)** | Contributing to a friend's free browser platform for 2 to 4 player Commander card games. *Private repo.* |
 | 🔧 | **[UnrealCV PR](https://github.com/unrealcv/unrealcv/pull/328)** | Merged open-source C++ contribution to UnrealCV. |
 | 📐 | **[Math thesis](https://franciscomoralespuente.com/publications/NetworkFlowsRL_MathThesis.pdf)** | Network flows and linear programming for shaping RL rewards. |
 

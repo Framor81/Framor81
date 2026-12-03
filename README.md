@@ -1,30 +1,44 @@
-### Hi, I'm Francisco 👋
+<div align="center">
 
-I'm a software engineer in Austin. I studied Computer Science and Math at Pomona College ('26), and most of what I build starts with a real person who needs it, whether that's a student trying to get to the airport or someone who can only control a robot with their eyes.
+# Hi, I'm Francisco 👋
 
-Long term, I want to build assistive robots for people with limited mobility. Day to day, I build agent harnesses that connect Claude models to tools through MCP, and on the side I'm setting up a small Slurm and Kubernetes cluster to learn how compute clusters actually get scheduled, monitored, and fixed when they break.
+**Software engineer in Austin · Pomona '26, CS + Math**
+I build things real people rely on, and I'm working toward assistive robots for people with limited mobility.
 
----
+[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://franciscomoralespuente.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-morales-puente-a93479259/)
 
-#### Things I've built
-
-🚐 **[P-ickup](https://github.com/aspc/pickup)** · [p-ickup.com](https://p-ickup.com/)
-My cofounder and I built this to replace the Google Sheet Pomona used to group students into shared airport rides. It became the matching system 900+ students used, with a Python matching engine and an admin dashboard the operations team used every day. I was on call during travel rushes, and Pomona's student government ended up buying it.
-
-👁️ **[Eyes in Motion](https://github.com/Framor81/2024-SURP--Eyes-In-Motion-)** · [poster](https://franciscomoralespuente.com/publications/EyesInMotionPoster.pdf)
-Driving a robot with just your eyes. I wrote the gaze control in Python and OpenCV and sent commands to the robot over TCP. It took 3rd place at the ACM Student Research Competition at Tapia 2025, and my senior project rebuilt the tracker with MediaPipe and a custom CNN so it held up in changing light ([paper](https://franciscomoralespuente.com/publications/EyesInContinuedMotion_CSSeniorThesis.pdf)).
-
-🛤️ **[BoxSim](https://github.com/Framor81/BoxSim)** *(still in progress)*
-A tool for drawing paths along the ground in Unreal Engine 5, to scale and placed exactly where you want them, so a simulated robot can learn to follow them. It records labeled camera frames along the path and trains a small model to steer.
-
-🔧 **[UnrealCV pull request](https://github.com/unrealcv/unrealcv/pull/328)**
-My first merged open-source contribution: C++ commands for changing an object's materials, which my lab needed for randomizing simulated scenes.
-
-📐 **[Network Flows in Reinforcement Learning](https://franciscomoralespuente.com/publications/NetworkFlowsRL_MathThesis.pdf)**
-My math thesis, on using linear programming and shadow prices to shape how a reinforcement learning agent is rewarded.
+</div>
 
 ---
 
-**Usually working in** Python, TypeScript, C++, Java, SQL, and Bash on Linux, with Grafana and Prometheus for watching things run.
+### 🛠️ Things I've built
 
-More about me on my [website](https://franciscomoralespuente.com) or [LinkedIn](https://www.linkedin.com/in/francisco-morales-puente-a93479259/).
+| | Project | What it is |
+|:-:|---|---|
+| 🚐 | **[P-ickup](https://github.com/aspc/pickup)** | Airport rideshare matching used by **900+ students**. Bought by Pomona's student government. |
+| 👁️ | **[Eyes in Motion](https://github.com/Framor81/2024-SURP--Eyes-In-Motion-)** | Drive a robot with your eyes. 🥉 **3rd place**, ACM Student Research Competition at Tapia 2025. |
+| 🛤️ | **[BoxSim](https://github.com/Framor81/BoxSim)** | Draw paths in Unreal Engine 5 for a simulated robot to follow. *In progress.* |
+| 🔧 | **[UnrealCV PR](https://github.com/unrealcv/unrealcv/pull/328)** | Merged open-source C++ contribution to UnrealCV. |
+| 📐 | **[Math thesis](https://franciscomoralespuente.com/publications/NetworkFlowsRL_MathThesis.pdf)** | Network flows and linear programming for shaping RL rewards. |
+
+### 🌱 Right now
+
+Building agent harnesses with Claude and MCP, and setting up a small Slurm + Kubernetes cluster to learn how compute clusters run.
+
+### 🧰 Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)

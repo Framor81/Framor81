@@ -17,6 +17,7 @@ I build things real people rely on, and I'm working toward assistive robots for 
 |:-:|---|---|
 | 🚐 | **[P-ickup](https://github.com/aspc/pickup)** | Airport rideshare matching for **900+ of Pomona's 1,500+ students**. Matched **1,600+ ride requests (~88%)**, cut each matching run from **4 to 2 min**, and was bought by student government for **$10K**. |
 | 👁️ | **[Eyes in Motion](https://github.com/Framor81/2024-SURP--Eyes-In-Motion-)** | Drive a robot with your eyes. 🥉 **3rd place**, ACM Student Research Competition at Tapia 2025. |
+| 🎸 | **[Strum Coach](https://github.com/Framor81/strum-coach)** · [try it](https://franciscomoralespuente.com/strum) | Guitar practice in the browser. Grades your strumming timing and recognizes the chord you played, with signal processing written from scratch. |
 | 🛤️ | **[BoxSim](https://github.com/Framor81/BoxSim)** | Draw paths in Unreal Engine 5 for a simulated robot to follow. *In progress.* |
 | 🃏 | **[OpenArena](https://openarena-jack.duckdns.org/)** | Contributor to a free browser platform for 2 to 4 player Commander card games. *Private repo.* |
 | 🔧 | **[UnrealCV PR](https://github.com/unrealcv/unrealcv/pull/328)** | Merged open-source C++ contribution to UnrealCV. |
